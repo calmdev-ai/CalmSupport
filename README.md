@@ -8,7 +8,7 @@
 Handle customer requests from email, Messenger and Instagram in one inbox. Check a suggested reply against your project’s documentation and code before sending it.
 
 <p align="center">
-  <img src="images/screenshot.webp" alt="A sample billing request with the project references that help answer it" width="778">
+  <img src="images/screenshot.webp" alt="A sample billing request with the project references that help answer it" width="878">
 </p>
 
 [Browse issues](https://github.com/calmdev-ai/CalmSupport/issues) · [Report a bug](https://github.com/calmdev-ai/CalmSupport/issues/new?body=App%20version%20and%20operating%20system%0A%0ASteps%20to%20reproduce%0A%0AExpected%20result%0A%0AActual%20result%0A) · [Suggest a feature](https://github.com/calmdev-ai/CalmSupport/issues/new?body=What%20I%20want%20to%20do%0A%0AWhat%20gets%20in%20the%20way%0A%0ASuggested%20improvement%0A)
